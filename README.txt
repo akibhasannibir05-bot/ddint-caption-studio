@@ -1,4 +1,4 @@
-DDInt Caption Studio — Free Hybrid Preview v0.2
+DDInt Caption Studio — Free Hybrid Preview v0.3
 
 RUN
 1. Extract this ZIP.
@@ -26,3 +26,12 @@ B. Optional online AI adapter: only connect a provider if a genuinely free tier 
 C. Shared team login/database: evaluate Supabase Free or another free-tier backend; free-tier limits and inactivity policies apply.
 D. Video transcription/OCR: prefer local open-source processing on a capable computer. Fully automated cloud processing may incur costs or have free-tier limits.
 E. Deploy a static preview on a free hosting subdomain first; later connect a custom subdomain if DNS/domain ownership is available.
+
+
+V0.3 CAPTION GENERATOR UPDATE
+- Added tone selection: Professional & Human, Informative, Warm & Encouraging, Persuasive.
+- Added short, standard and detailed caption length settings.
+- Added CTA choices: natural invitation, DDInt contact details, or no CTA.
+- Improved framework-specific local caption structures across all 10 DDInt frameworks.
+- Auto-select now detects more source keywords.
+- The engine remains local/template-based, not a full AI model. It does not fact-check source information. Review all factual claims before publishing.
